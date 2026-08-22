@@ -1,5 +1,5 @@
 # BankingManagementSystem
-C++, SQLite
-Visual Studio
-MVSC compiler
+C++, SQLite<br>
+Visual Studio<br>
+MVSC compiler<br>
 cl main.cpp database\Database.cpp services\AuthenticationService.cpp services\BankingService.cpp ui\Menu.cpp sqlite3.c     
